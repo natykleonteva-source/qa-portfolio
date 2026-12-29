@@ -1,6 +1,8 @@
-# QA Portfolio — MUSIC SPACE
+# QA Portfolio — Nataliia Chernous
 
 **Junior QA Engineer · Manual QA · Web, Mobile, PWA**
+
+GoIT QA Manual course, July 2026 (certificate ID 47559, 58 hours, ISTQB preparation).
 
 Test documentation from the full testing of [MUSIC SPACE](https://music-space.music-space.workers.dev), a music education platform (website + installable PWA, 22 languages): lessons, music games, tuner, metronome, recording studio, community, kids' mode.
 
@@ -27,4 +29,4 @@ Role: requirements, content, test documentation and acceptance testing. Developm
 
 Тест-документація повного тестування освітньої музичної платформи [MUSIC SPACE](https://music-space.music-space.workers.dev): 85 тест-кейсів, 12 баг-репортів, звіт про тестування. Документи українською — посилання вище.
 
-Курс GoIT «QA Engineer», вересень 2026.
+Курс GoIT «QA Manual», липень 2026 (сертифікат ID 47559, 58 годин).
